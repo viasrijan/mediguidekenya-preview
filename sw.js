@@ -1,5 +1,5 @@
 /* MediGuideKenya PWA service worker — staging preview build */
-const VERSION = "mgk-preview-v1";
+const VERSION = "mgk-preview-v2";
 const CORE = `${VERSION}-core`;
 const RUNTIME = `${VERSION}-runtime`;
 
@@ -15,7 +15,8 @@ const CORE_ASSETS = [
   "./icon-512.png",
   "./icon-maskable-512.png",
   "./apple-touch-icon.png",
-  "./favicon-32.png"
+  "./favicon-32.png",
+  "./og-image.png"
 ];
 
 self.addEventListener("install", (event) => {
